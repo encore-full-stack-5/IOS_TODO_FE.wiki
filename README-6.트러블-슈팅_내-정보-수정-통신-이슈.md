@@ -22,7 +22,7 @@ Success response data: Optional(13 bytes)
 -> nickname, email, userPublicScope는 myinfoedit페이지에서 수정하지만 image는 mypage에서 수정한다는 차이가 있었음 <br/>
 이로인해 통신 코드보다는 JSON 형식의 소통 방식에 문제가 있을 수 있다고 판단하고 다시 api를 참고하여 nickname, email, userPublicScope, image를 하나씩 점검하기 시작함
 
-## * ‼️해결 방법
+## ‼️해결 방법
 ```
 //content-Type 수정
 let headers: HTTPHeaders = [
